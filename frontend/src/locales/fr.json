@@ -587,6 +587,31 @@
     "publicpage": {
       "name": "Page publique",
       "description": "Affiche une page de contact aux personnes qui scannent une étiquette sans être connectées, pour qu’elles puissent signaler un objet trouvé."
+    },
+    "reports": {
+      "name": "Rapports",
+      "description": "Repère les entrées incomplètes, les doublons potentiels, les objets peut-être inutilisés et les rappels à venir dans l’inventaire.",
+      "incomplete": "Entrées incomplètes",
+      "duplicates": "Doublons potentiels",
+      "unused": "Peut-être inutilisés",
+      "expiring": "Échéances proches",
+      "months": "{{months}} mois",
+      "estimate": "Estimation basée sur les modifications et les fichiers ajoutés, sans historique complet. Si les prêts sont activés, vos prêts en cours et les retours récents sont exclus.",
+      "updated": "Dernière modification : {{date}}",
+      "loading": "Chargement du rapport…",
+      "error": "Impossible de charger ce rapport.",
+      "empty": "Aucune entrée correspondante.",
+      "reasons": {
+        "photo": "Sans photo",
+        "category": "Sans catégorie",
+        "location": "Sans emplacement",
+        "label": "Sans code d’étiquette (attribué à la première impression)",
+        "name": "Nom manquant",
+        "barcode": "Même code-barres de produit",
+        "similar": "Noms similaires dans la même catégorie",
+        "unused": "Aucune activité récente enregistrée",
+        "expiring": "Rappels dans les 30 prochains jours"
+      }
     }
   },
   "navActions": {

@@ -587,6 +587,31 @@
     "publicpage": {
       "name": "Página pública",
       "description": "Muestra una página de contacto a quien escanee una etiqueta sin iniciar sesión, para que pueda avisar de un objeto encontrado."
+    },
+    "reports": {
+      "name": "Informes",
+      "description": "Busca entradas incompletas, posibles duplicados, objetos en desuso y próximos recordatorios en el inventario.",
+      "incomplete": "Entradas incompletas",
+      "duplicates": "Posibles duplicados",
+      "unused": "Posiblemente en desuso",
+      "expiring": "Próximos vencimientos",
+      "months": "{{months}} meses",
+      "estimate": "Estimación basada en cambios y archivos subidos, no en un historial completo. Si Préstamos está activado, se excluyen tus préstamos abiertos y los devueltos recientemente.",
+      "updated": "Última edición: {{date}}",
+      "loading": "Cargando informe…",
+      "error": "No se pudo cargar el informe.",
+      "empty": "No hay entradas que coincidan.",
+      "reasons": {
+        "photo": "Sin foto",
+        "category": "Sin categoría",
+        "location": "Sin ubicación",
+        "label": "Sin código de etiqueta (se asigna en la primera impresión)",
+        "name": "Falta el nombre",
+        "barcode": "Mismo código de barras de producto",
+        "similar": "Nombres similares en la misma categoría",
+        "unused": "Sin actividad reciente registrada",
+        "expiring": "Recordatorios en los próximos 30 días"
+      }
     }
   },
   "navActions": {

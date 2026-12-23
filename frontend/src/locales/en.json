@@ -593,6 +593,31 @@
     "publicpage": {
       "description": "Shows a contact page to people who scan a label without signing in, so they can report a found item.",
       "name": "Public page"
+    },
+    "reports": {
+      "name": "Reports",
+      "description": "Find incomplete entries, possible duplicates, potentially unused items and upcoming reminders in an inventory.",
+      "incomplete": "Incomplete entries",
+      "duplicates": "Possible duplicates",
+      "unused": "Possibly unused",
+      "expiring": "Expiring soon",
+      "months": "{{months}} months",
+      "estimate": "Estimated from edits and uploads, not a full activity history. If Loans is enabled, your open and recently returned loans are excluded.",
+      "updated": "Last edited {{date}}",
+      "loading": "Loading report…",
+      "error": "Could not load this report.",
+      "empty": "No matching entries.",
+      "reasons": {
+        "photo": "No photo",
+        "category": "No category",
+        "location": "No location",
+        "label": "No label code (assigned on first print)",
+        "name": "Missing name",
+        "barcode": "Same product barcode",
+        "similar": "Similar names in the same category",
+        "unused": "No recent activity recorded",
+        "expiring": "Reminders due within 30 days"
+      }
     }
   },
   "navActions": {

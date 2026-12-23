@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react"
-import { useNavigate } from "react-router"
+import { useLocation, useNavigate } from "react-router"
 import { ScanBarcode, ScanLine } from "lucide-react"
 
 import Scanner from "@/components/qr-bar-code/Scanner"
@@ -58,6 +58,8 @@ export default function ManageCodes() {
 		const query = searchQuery.trim().toLowerCase()
 		return query ? items.filter((item) => item.name.toLowerCase().includes(query)) : items
 	}, [items, searchQuery])
+	const { state } = useLocation()
+	const initialSelection = useRef<string[] | null>(Array.isArray(state?.selectedEntryIds) ? state.selectedEntryIds : null)
 	const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set())
 	const [options, setOptions] = useState<CodeSheetOptions>({
 		code_type: "qr",
@@ -120,7 +122,14 @@ export default function ManageCodes() {
 		return loadCodeItems()
 			.then((loaded) => {
 				// An older reload can finish after a newer one, so only the newest response updates the list.
-				if (reload === latestReload.current) setItems(loaded)
+				if (reload !== latestReload.current) return
+				setItems(loaded)
+				// Apply a linked selection only once and only to entries still in this inventory.
+				if (initialSelection.current) {
+					const available = new Set(loaded.map((item) => item.uuid))
+					setSelectedIds(new Set(initialSelection.current.filter((id) => available.has(id))))
+					initialSelection.current = null
+				}
 			})
 			.catch((reason) => setError(reason instanceof Error ? reason.message : t("manageCodes.errors.load")))
 			.finally(() => setIsLoading(false))

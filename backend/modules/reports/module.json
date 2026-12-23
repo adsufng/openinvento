@@ -1,0 +1,5 @@
+{
+  "name": "Reports",
+  "description": "Find incomplete entries, possible duplicates, potentially unused items and upcoming reminders in an inventory.",
+  "uses": ["page"]
+}

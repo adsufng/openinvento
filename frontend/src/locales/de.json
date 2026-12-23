@@ -593,6 +593,31 @@
     "publicpage": {
       "description": "Zeigt Personen, die ein Label ohne Anmeldung scannen, eine Kontaktseite, damit sie einen Fund melden können.",
       "name": "Öffentliche Seite"
+    },
+    "reports": {
+      "name": "Berichte",
+      "description": "Zeigt unvollständige Einträge, mögliche Duplikate, eventuell ungenutzte Gegenstände und anstehende Erinnerungen im Inventar.",
+      "incomplete": "Unvollständige Einträge",
+      "duplicates": "Mögliche Duplikate",
+      "unused": "Eventuell ungenutzt",
+      "expiring": "Bald fällig",
+      "months": "{{months}} Monate",
+      "estimate": "Schätzung anhand von Änderungen und Uploads, kein vollständiger Verlauf. Wenn Ausleihen aktiviert sind, werden deine offenen und kürzlich zurückgegebenen Ausleihen ausgeschlossen.",
+      "updated": "Zuletzt bearbeitet am {{date}}",
+      "loading": "Bericht wird geladen…",
+      "error": "Der Bericht konnte nicht geladen werden.",
+      "empty": "Keine passenden Einträge.",
+      "reasons": {
+        "photo": "Ohne Foto",
+        "category": "Ohne Kategorie",
+        "location": "Ohne Lagerort",
+        "label": "Ohne Labelcode (wird beim ersten Druck vergeben)",
+        "name": "Fehlender Name",
+        "barcode": "Gleicher Produktbarcode",
+        "similar": "Ähnliche Namen in derselben Kategorie",
+        "unused": "Keine neueren Aktivitäten erfasst",
+        "expiring": "Erinnerungen in den nächsten 30 Tagen"
+      }
     }
   },
   "navActions": {
